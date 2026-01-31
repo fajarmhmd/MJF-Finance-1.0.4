@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "MJF Finance",
+    "slug": "MJF-Finance",
+    "version": "1.0.4",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#737373"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.azizee.ai.MJFFinance"
+    },
+    "android": {
+      "package": "com.azizee.ai.MJFFinance",
+      "versionCode": 5,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#737373"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "87e0ea09-8234-44cf-aa4a-86e71470985b"
+      }
+    }
+  }
+}
